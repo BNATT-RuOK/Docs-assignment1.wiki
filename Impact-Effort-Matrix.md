@@ -11,3 +11,6 @@ The features for the first release were selected based on the Impact-Effort Matr
 * **🔴 NO WIN (High Effort / Low Impact):** `Abnormal Movement Detection`.Intentionally excluded due to complex algorithms and a high risk of false alarms (e.g., phone dropping), which could drain development time.
 
 **Smart Resource Allocation:** By categorizing tasks this way, our 5-person team can split up effectively: secure the "Easy Wins" first, then dedicate our core strength to mastering the "Strategical Wins".
+
+
+⬅️ **Previous:** [MVP Features](MVP-Features) | **Next:** [User Flows](User-Flows) ➡️
