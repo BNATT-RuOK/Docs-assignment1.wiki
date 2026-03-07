@@ -1,15 +1,15 @@
-# Bạn có ổn không? (RuOK) 
-**"Một chạm bình an, xua tan lo lắng"**
+# Ban Co On Khong? (RuOK)
+**"One tap for peace of mind, easing every worry"**
 
-## Mục đích dự án
-RuOK là ứng dụng di động theo mô hình Hybrid, kết hợp giữa việc kiểm tra an toàn hàng ngày (Passive Monitoring) và phản ứng khẩn cấp (Active SOS). Dự án hướng tới đối tượng người trẻ sống tự lập, sinh viên xa nhà, hoặc những người thường xuyên đi làm ca đêm, giúp họ kết nối an toàn với gia đình mà không có cảm giác bị theo dõi 24/7.
+## Project Purpose
+RuOK is a Hybrid-model mobile application that combines daily safety check-ins (Passive Monitoring) with rapid emergency response (Active SOS). The project is dedicated to young adults living independently, students away from home, and frequent night-shift workers. It empowers them to stay safely connected with their families without the feeling of being tracked 24/7.
 
-## Mục tiêu cốt lõi
-- Xây dựng cơ chế "Privacy by Design": Chỉ gửi vị trí khi thực sự có sự cố hoặc lỡ hẹn check-in.
-- Cung cấp luồng SOS nhanh chóng, thu thập đa phương tiện (ảnh, ghi âm) để tối ưu thời gian ứng cứu.
-- Đảm bảo trải nghiệm người dùng mượt mà, không gây hao pin ở chế độ chạy ngầm.
+## Core Objectives
+- **Implement "Privacy by Design":** Location data is only decrypted and transmitted during an actual emergency or a missed check-in.
+- **Provide a Rapid SOS Flow:** Instantly captures multimedia evidence (photos and audio recordings) to optimize and accelerate rescue operations.
+- **Ensure Seamless UX:** Delivers a smooth user experience with minimal battery consumption while running in the background.
 
-## Đội ngũ phát triển (Nhóm BNATT)
+## Development Team (Group BNATT)
 1. **Phan Thị Cẩm Vân (2313873)** - Project Manager
 2. **Nguyễn Văn Trung (2213705)** - Product Strategist / UX
 3. **Đặng Minh Tuấn (2213765)** - Business Analyst
