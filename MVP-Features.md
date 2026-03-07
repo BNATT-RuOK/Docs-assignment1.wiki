@@ -103,3 +103,6 @@
 - When I open the History section,
 - Then I see a list of check-ins with timestamps and location status,
 - And any check-in without GPS data is labelled "Location unavailable".
+
+
+⬅️ **Previous:** [Business Model Canvas](Business-Canvas) | **Next:** [Impact-Effort Matrix](Impact-Effort-Matrix) ➡️
