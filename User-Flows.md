@@ -53,3 +53,6 @@ The critical, rapid-response flow that bypasses standard UI to capture media and
 - All three capture tasks (GPS, photos, audio) run **concurrently** upon SOS activation.
 - If permissions are denied, a clear error is displayed — SOS cannot proceed without them.
 - Media is uploaded to cloud storage before alerts are dispatched to trusted contacts.
+
+
+⬅️ **Previous:** [Impact-Effort Matrix](Impact-Effort-Matrix) | 🏠 **Back to:** [Project Overview](Home)
