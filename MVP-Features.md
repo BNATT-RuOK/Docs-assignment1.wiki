@@ -33,6 +33,7 @@
 - Then the system creates a new account or logs me into my existing account,
 - And redirects me to the main screen.
 
+> 🔀 *(For the visual step-by-step process, view the [Registration & Authentication Flow](User-Flows)).*
 ---
 
 ### Epic B – Safety Monitoring & Emergency Response
@@ -46,6 +47,8 @@
 - When any scheduled time is reached, the system triggers a push notification,
 - Then if no response is received within the pre-defined grace period, the system retrieves my GPS coordinates and sends an alert to my emergency contacts.
 
+> 🔀 *(See exactly how users interact with this in the [Scheduled Safety Check-in Flow](User-Flows)).*
+
 #### B2. Emergency SOS Activation
 **User Story:** As a user in distress, I want to trigger an SOS via hardware buttons or the UI, so that my location and environment data are instantly shared.
 
@@ -58,6 +61,7 @@
 - And uploads all data to the cloud server,
 - And sends an emergency alert with location and captured data to all emergency contacts.
 
+> 🔀 *(Review the critical background processes in our [Emergency SOS Activation Flow](User-Flows)).*
 ---
 
 ### Epic C – Late Check-in Detection and Alerts
