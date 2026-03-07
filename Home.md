@@ -15,3 +15,6 @@ RuOK is a Hybrid-model mobile application that combines daily safety check-ins (
 3. **Đặng Minh Tuấn (2213765)** - Business Analyst
 4. **Kim Nhật Tuấn (2213771)** - Market Researcher
 5. **Đinh Ngọc Khánh (2311501)** - UX & Researcher
+
+
+👉 **Next:** [Market Research & Competitor Analysis](Market-Research)
