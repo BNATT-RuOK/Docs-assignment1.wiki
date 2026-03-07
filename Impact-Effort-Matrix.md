@@ -10,6 +10,8 @@ The features for the first release were selected based on the Impact-Effort Matr
 * **🟡 WEAK WINS (Low Impact / Low Effort):** `Activity Log & History`.While it doesn't save lives directly, it takes very little effort to implement and gives the app a professional, complete feel.
 * **🔴 NO WIN (High Effort / Low Impact):** `Abnormal Movement Detection`.Intentionally excluded due to complex algorithms and a high risk of false alarms (e.g., phone dropping), which could drain development time.
 
+> ⭐ *Read the full User Stories and Acceptance Criteria for these selected features in our [MVP & Epics](MVP-Features) documentation.*
+
 **Smart Resource Allocation:** By categorizing tasks this way, our 5-person team can split up effectively: secure the "Easy Wins" first, then dedicate our core strength to mastering the "Strategical Wins".
 
 
