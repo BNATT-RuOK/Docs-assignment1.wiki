@@ -43,3 +43,6 @@ The market is split: some apps handle only emergency response (post-incident), o
 Apps with human support (e.g., Snug) are expensive and limited to Western regions. Free apps tend to have outdated interfaces.
 
 **Opportunity:** Build a modern, friendly interface (avoiding fear-inducing design). Integrate popular local messaging platforms (e.g., Zalo in Vietnam) to ensure reliable notifications without international SMS fees.
+
+
+⬅️ **Previous:** [Project Overview](Home) | **Next:** [Business Model Canvas](Business-Canvas) ➡️
